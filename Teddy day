@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Teddy Day 🧸</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(180deg, #ffe6f0, #fff);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .card {
+      background: white;
+      width: 90%;
+      max-width: 420px;
+      padding: 24px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      position: relative;
+    }
+
+    .cover {
+      cursor: pointer;
+    }
+
+    .cover h1 {
+      font-size: 26px;
+      color: #d6336c;
+    }
+
+    .cover p {
+      color: #555;
+      font-size: 14px;
+    }
+
+    .teddy {
+      font-size: 64px;
+      margin: 12px 0;
+    }
+
+    .letter {
+      display: none;
+      animation: fadeIn 0.6s ease;
+    }
+
+    .letter p {
+      font-size: 15px;
+      line-height: 1.6;
+      color: #333;
+      margin: 10px 0;
+    }
+
+    .signature {
+      margin-top: 20px;
+      font-weight: 600;
+      color: #d6336c;
+    }
+
+    .heart {
+      position: absolute;
+      font-size: 18px;
+      animation: float 6s infinite ease-in-out;
+      opacity: 0.8;
+    }
+
+    .heart:nth-child(1) { left: 15%; animation-delay: 0s; }
+    .heart:nth-child(2) { left: 40%; animation-delay: 2s; }
+    .heart:nth-child(3) { left: 65%; animation-delay: 4s; }
+    .heart:nth-child(4) { left: 85%; animation-delay: 1s; }
+
+    @keyframes float {
+      0% { bottom: -20px; opacity: 0; }
+      50% { opacity: 1; }
+      100% { bottom: 110%; opacity: 0; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card" onclick="openLetter()">
+    <!-- Cover -->
+    <div class="cover" id="cover">
+      <div class="teddy">🧸💖</div>
+      <h1>Happy Teddy Day</h1>
+      <p>Tap to open your letter 💌</p>
+    </div>
+
+    <!-- Letter -->
+    <div class="letter" id="letter">
+      <p>And so it’s teddy day today!</p>
+
+      <p>
+        My parents always kept saying teddies are just a character, they’re not real, they don’t exist.
+        But look at you! You’re my comfort person, my safe space, the person I’m gonna call home 🥺
+        Teddy nai bulau toh aur kya bulau?
+      </p>
+
+      <p>
+        I know I don’t say it aloud so much but you’ve made my life so much better by just existing in it!
+        It physically pains me when we’re not talking, but when I’m with you I just forget about the world.
+      </p>
+
+      <p>
+        And hence, teddies are so much real. You exist. My personal 🧸
+      </p>
+
+      <p>
+        Happy teddy day my ❤️! Life is so much better with you in it.
+      </p>
+
+      <div class="signature">
+        With love,<br />
+        Siya 💋
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Hearts -->
+  <div class="heart">❤️</div>
+  <div class="heart">💗</div>
+  <div class="heart">💖</div>
+  <div class="heart">💞</div>
+
+  <script>
+    function openLetter() {
+      document.getElementById("cover").style.display = "none";
+      document.getElementById("letter").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
